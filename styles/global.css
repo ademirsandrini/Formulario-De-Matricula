@@ -1,7 +1,7 @@
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 :root {
@@ -25,9 +25,8 @@
 
 body {
   overflow: hidden;
-
-  font: var(--text);
   color: var(--text-secondary);
+  font: var(--text);
 }
 
 h1,
@@ -36,8 +35,8 @@ h2 {
 }
 
 img {
-  max-width: 100%;
   height: auto;
+  max-width: 100%;
 }
 
 .flex {

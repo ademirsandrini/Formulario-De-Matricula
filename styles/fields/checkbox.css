@@ -1,13 +1,13 @@
 .terms-and-conditions-wrapper {
-  margin-top: 3rem;
+  position: relative;
+  align-items: flex-start;
   display: flex;
   gap: 0.75rem;
-  align-items: flex-start;
-  position: relative;
+  margin-top: 3rem;
 
   strong {
-    font-weight: 500;
     color: var(--text-highlight);
+    font-weight: 500;
   }
 }
 
@@ -15,22 +15,22 @@
   position: relative;
 
   .checkbox {
-    width: 1.25rem;
-    height: 1.25rem;
+    position: relative;
     border: 1px solid var(--stroke-default);
     border-radius: 0.25rem;
-    background-color: var(--surface-secondary);
-    position: relative;
     flex-shrink: 0;
+    height: 1.25rem;
+    width: 1.25rem;
+    background-color: var(--surface-secondary);
     transition: border-color 0.2s ease;
 
     &.checkbox-icon {
-      width: 1.25rem;
-      height: 1.25rem;
       flex-shrink: 0;
-      background-repeat: no-repeat;
+      height: 1.25rem;
+      width: 1.25rem;
       background-position: center;
       background-size: cover;
+      background-repeat: no-repeat;
       pointer-events: none;
     }
   }
@@ -49,10 +49,10 @@
   input[type="checkbox"] {
     all: unset;
     position: absolute;
-    top: 0;
     left: 0;
-    width: 1.25rem;
+    top: 0;
     height: 1.25rem;
+    width: 1.25rem;
     cursor: pointer;
     opacity: 0;
     z-index: 1;

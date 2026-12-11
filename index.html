@@ -40,12 +40,12 @@
 
             <div class="input-wrapper">
               <label for="data-nascimento">Data de nascimento</label>
-              <input type="date" id="data-nascimento" name="birth" lang="pt-BR" />
+              <input id="data-nascimento" name="birth" type="date" lang="pt-BR" />
             </div>
 
             <div class="select-wrapper">
               <label for="sexo">Sexo</label>
-              <select name="gender" id="sexo">
+              <select id="sexo" name="gender">
                 <option value="female">Feminino</option>
                 <option value="male">Masculino</option>
                 <option value="na">Prefiro não responder</option>
@@ -54,14 +54,14 @@
 
             <div class="textarea-wrapper">
               <label for="informacoes-medicas">Informações médicas</label>
-              <textarea name="medical-info" id="informacoes-medicas" cols="30" rows="5"
+              <textarea id="informacoes-medicas" name="medical-info" cols="30" rows="5"
                 placeholder="A criança possui alguma condição médica que a escola deve estar ciente? (Se sim, especifique)"></textarea>
             </div>
 
             <div class="dropzone-wrapper">
               <label for="certidao-nascimento">Certidão de nascimento</label>
               <div class="dropzone">
-                <input type="file" id="certidao-nascimento" name="birth-file" />
+                <input id="certidao-nascimento" name="birth-file" type="file" />
                 <svg width="59" height="60" viewBox="0 0 59 60" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <g filter="url(#filter0_d_4131_154)">
                     <path
@@ -99,28 +99,28 @@
 
             <div class="input-wrapper">
               <label for="cep">CEP</label>
-              <input type="text" id="cep" name="cep" placeholder="01234-567" />
+              <input id="cep" name="cep" type="text" placeholder="01234-567" />
             </div>
 
             <div class="flex">
               <div class="input-wrapper flex-2">
                 <label for="rua">Rua</label>
-                <input type="text" id="rua" name="rua" value="Rua das Flores" disabled />
+                <input id="rua" name="rua" type="text" value="Rua das Flores" disabled />
               </div>
               <div class="input-wrapper flex-1">
                 <label for="numero">Número</label>
-                <input type="text" id="numero" name="numero" />
+                <input id="numero" name="numero" type="text" />
               </div>
             </div>
 
             <div class="flex">
               <div class="input-wrapper flex-2">
                 <label for="cidade">Cidade</label>
-                <input type="text" id="cidade" name="cidade" value="São Paulo" disabled />
+                <input id="cidade" name="cidade" type="text" value="São Paulo" disabled />
               </div>
               <div class="input-wrapper flex-1">
                 <label for="estado">Estado</label>
-                <input type="text" id="estado" name="estado" value="SP" disabled />
+                <input id="estado" name="estado" type="text" value="SP" disabled />
               </div>
             </div>
           </fieldset>
@@ -130,18 +130,18 @@
 
             <div class="input-wrapper">
               <label for="nome-responsavel">Nome do responsável</label>
-              <input type="text" id="nome-responsavel" name="guardian" />
+              <input id="nome-responsavel" name="guardian" type="text" />
               <small>Principal responsável legal e contato de emergência</small>
             </div>
 
             <div class="input-wrapper">
               <label for="telefone">Telefone</label>
-              <input type="tel" id="telefone" name="phone" placeholder="(19) 9 9888-1744" />
+              <input id="telefone" name="phone" type="tel" placeholder="(19) 9 9888-1744" />
             </div>
 
             <div class="input-wrapper">
               <label for="email">Email</label>
-              <input type="email" name="mail" id="email" placeholder="exemplo@email.com" required />
+              <input id="email" name="mail" type="email" placeholder="exemplo@email.com" required />
               <div class="error">
                 <img src="assets/icons/alert-circle.svg" alt="icone de alerta vermelho" />
                 <span>Insira um e-mail válido</span>
@@ -158,14 +158,14 @@
               <div class="radio-wrapper">
                 <div class="radio-option">
                   <div class="radio-indicator"></div>
-                  <input type="radio" name="study-shift" value="morning" id="turno-manha" />
+                  <input id="turno-manha" name="study-shift" type="radio" value="morning" />
                   <img src="assets/icons/sun-cloud-02.svg" alt="icone de sol com nuvem" />
                   <label for="turno-manha">Manhã</label>
                 </div>
 
                 <div class="radio-option">
                   <div class="radio-indicator"></div>
-                  <input type="radio" name="study-shift" value="evening" id="turno-tarde" />
+                  <input id="turno-tarde" name="study-shift" type="radio" value="evening" />
                   <img src="assets/icons/sun-02.svg" alt="icone de sol" />
                   <label for="turno-tarde">Tarde</label>
                 </div>
@@ -178,42 +178,42 @@
               <div class="radio-wrapper">
                 <div class="radio-option">
                   <div class="radio-indicator"></div>
-                  <input type="radio" name="sport" id="esporte-futebol" />
+                  <input id="esporte-futebol" name="sport" type="radio" />
                   <img src="assets/icons/football.svg" alt="icone de futebol" />
                   <label for="esporte-futebol">Futebol</label>
                 </div>
 
                 <div class="radio-option">
                   <div class="radio-indicator"></div>
-                  <input type="radio" name="sport" id="esporte-basquete" />
+                  <input id="esporte-basquete" name="sport" type="radio" />
                   <img src="assets/icons/basketball-02.svg" alt="icone de basquete" />
                   <label for="esporte-basquete">Basquete</label>
                 </div>
 
                 <div class="radio-option">
                   <div class="radio-indicator"></div>
-                  <input type="radio" name="sport" id="esporte-natacao" />
+                  <input id="esporte-natacao" name="sport" type="radio" />
                   <img src="assets/icons/swimming.svg" alt="icone de natação" />
                   <label for="esporte-natacao">Natação</label>
                 </div>
 
                 <div class="radio-option">
                   <div class="radio-indicator"></div>
-                  <input type="radio" name="sport" id="esporte-yoga" />
+                  <input id="esporte-yoga" name="sport" type="radio" />
                   <img src="assets/icons/yoga-02.svg" alt="icone de yoga" />
                   <label for="esporte-yoga">Yoga</label>
                 </div>
 
                 <div class="radio-option">
                   <div class="radio-indicator"></div>
-                  <input type="radio" name="sport" id="esporte-voleibol" />
+                  <input id="esporte-voleibol" name="sport" type="radio" />
                   <img src="assets/icons/volleyball.svg" alt="icone de voleibol" />
                   <label for="esporte-voleibol">Voleibol</label>
                 </div>
 
                 <div class="radio-option">
                   <div class="radio-indicator"></div>
-                  <input type="radio" name="sport" id="esporte-boxe" />
+                  <input id="esporte-boxe" name="sport" type="radio" />
                   <img src="assets/icons/boxing-glove-01.svg" alt="icone de boxe" />
                   <label for="esporte-boxe">Boxe</label>
                 </div>
@@ -222,7 +222,7 @@
           </fieldset>
 
           <div class="terms-and-conditions-wrapper input-wrapper terms-checkbox-wrapper">
-            <input type="checkbox" name="terms" id="aceite-termos" />
+            <input id="aceite-termos" name="terms" type="checkbox" />
             <div class="checkbox checkbox-icon"></div>
             <label for="aceite-termos">
               Declaro que li e concordo com os

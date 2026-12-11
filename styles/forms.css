@@ -5,14 +5,14 @@ form {
 }
 
 fieldset {
-  border: none;
   display: grid;
   gap: 1.5rem;
+  border: none;
 }
 
 legend {
-  font: 600 1rem/1.25 var(--font-family);
   margin-bottom: 1.5rem;
+  font: 600 1rem/1.25 var(--font-family);
 }
 
 fieldset + fieldset {
@@ -20,15 +20,15 @@ fieldset + fieldset {
 }
 
 .form-actions-wrapper {
-  margin-top: 3rem;
   display: flex;
   gap: 1rem;
+  margin-top: 3rem;
 }
 
 .form-actions-wrapper button {
   padding: 0.75rem 2rem;
-  border-radius: 0.5rem;
   font: 600 0.875rem/1.4 var(--font-family);
+  border-radius: 0.5rem;
   cursor: pointer;
   transition:
     background-color 0.2s ease,

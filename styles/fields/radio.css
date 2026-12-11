@@ -4,21 +4,18 @@ label + .radio-wrapper {
 
 .radio-wrapper {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
   gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
 }
 
 .radio-option {
+  position: relative;
+  display: grid;
+  gap: 0.5rem;
+  justify-items: center;
+  padding: 2rem 0.5rem 0.5rem;
   border: 1px solid var(--stroke-default);
   border-radius: 0.5rem;
-
-  display: grid;
-  justify-items: center;
-  gap: 0.5rem;
-
-  padding: 2rem 0.5rem 0.5rem;
-
-  position: relative;
   cursor: pointer;
   transition: border-color 0.2s ease;
 
@@ -30,15 +27,15 @@ label + .radio-wrapper {
   }
 
   & img {
-    width: 3rem;
     height: 3rem;
+    width: 3rem;
     pointer-events: none;
   }
 
   & label {
     margin-bottom: 0;
-    color: var(--text-primary);
     font: var(--text-sm);
+    color: var(--text-primary);
   }
 
   &:hover {
@@ -58,13 +55,11 @@ label + .radio-wrapper {
   }
 
   .radio-indicator {
-    background-image: url(../../assets/icons/raduis-default.svg);
-
-    width: 1.5rem;
-    height: 1.5rem;
-
     position: absolute;
-    top: 0.5rem;
     left: 0.5rem;
+    top: 0.5rem;
+    height: 1.5rem;
+    width: 1.5rem;
+    background-image: url(../../assets/icons/raduis-default.svg);
   }
 }
