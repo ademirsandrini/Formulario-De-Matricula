@@ -2,10 +2,12 @@
 
 **Interface de formulário web para matrícula em uma escola de educação infantil**, construída com HTML semântico e CSS modular. Layout em duas colunas, campos personalizados (texto, data, seleção, upload, rádios e checkbox) com estados de foco, erro e desabilitado.
 
+**Demo:** [Visualizar projeto publicado](https://ademirsandrini.github.io/Formulario-De-Matricula/)
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Accessibility](https://img.shields.io/badge/Acessibilidade-Semântica-0ea5e9?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Interface%20concluída%20%7C%20JS%20e%20responsivo%20em%20breve-f59e0b?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Interface%20estática%20concluída-22c55e?style=flat-square)
 
 > **English version:** A school enrollment form UI built with semantic HTML and modular CSS — grouped fieldsets, custom-styled native inputs, radio cards, checkbox terms and email validation states.
 
@@ -54,6 +56,17 @@ cd Formulario-De-Matricula
 # 3. Abra o arquivo index.html no navegador
 ```
 
+## 🚀 Publicação
+
+O projeto pode ser publicado gratuitamente com o GitHub Pages:
+
+1. Acesse **Settings > Pages** no repositório.
+2. Em **Build and deployment**, selecione **Deploy from a branch**.
+3. Escolha a branch `main` e a pasta `/ (root)`.
+4. Aguarde a publicação e acesse a URL acima.
+
+A hospedagem não envia os dados do formulário para um servidor; o projeto é atualmente uma interface estática.
+
 ## 📁 Estrutura de arquivos
 
 ```
@@ -88,7 +101,7 @@ Formulario-De-Matricula/
 - [x] Estrutura semântica do formulário
 - [x] Estilização dos campos e estados de foco/erro
 - [x] Layout em duas colunas (desktop)
-- [ ] Responsividade: empilhar o layout em telas pequenas
+- [ ] Responsividade para empilhar o layout em telas pequenas
 - [ ] Preenchimento automático do endereço pelo CEP com JavaScript (ViaCEP)
 - [ ] Máscara para o campo de telefone
 - [ ] Exibir o nome do arquivo selecionado na área de upload
@@ -100,7 +113,7 @@ Sugestões e pull requests são bem-vindos: faça um fork, crie uma branch com a
 
 ## 📄 Licença
 
-Distribuído sob a licença **MIT** — utilize e adapte o projeto mantendo os créditos ao autor.
+Este projeto não possui atualmente um arquivo de licença definido. Antes de reutilizar ou redistribuir o código, consulte o autor.
 
 ## 👤 Autor
 
